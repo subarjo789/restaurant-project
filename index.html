@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Nusantara - Digital Menu</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">Warung <span>Nusantara</span></a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="animate-text">Authentic Indonesian Flavors</h1>
+            <p class="animate-text">Experience Traditional Taste in Every Bite</p>
+            <a href="#menu" class="btn btn-primary animate-text">View Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span>Menu</span></h2>
+                <p>Discover the rich flavors of Indonesian cuisine</p>
+            </div>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="main">🍛 Main Dishes</button>
+                <button class="filter-btn" data-category="noodles">🍜 Noodles</button>
+                <button class="filter-btn" data-category="drinks">🍹 Drinks</button>
+                <button class="filter-btn" data-category="desserts">🍰 Desserts</button>
+            </div>
+            
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Main Dishes -->
+                <div class="menu-card" data-category="main">
+                    <div class="menu-image">
+                        <img src="img/nasigoreng.jpg" alt="Nasi Goreng">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 35.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Nasi Goreng</h3>
+                        <p>Indonesian fried rice with shrimp, chicken, and vegetables</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="main">
+                    <div class="menu-image">
+                        <img src="img/rendang.jpg" alt="Rendang">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 65.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Rendang</h3>
+                        <p>Slow-cooked beef in coconut milk and spices</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="main">
+                    <div class="menu-image">
+                        <img src="img/sate.jpg" alt="Satay">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 45.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Satay Ayam</h3>
+                        <p>Grilled chicken skewers with peanut sauce</p>
+                    </div>
+                </div>
+                
+                <!-- Noodles -->
+                <div class="menu-card" data-category="noodles">
+                    <div class="menu-image">
+                        <img src="img/mie.jpg" alt="Mie Goreng">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 30.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Mie Goreng</h3>
+                        <p>Fried noodles with chicken, vegetables, and egg</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="noodles">
+                    <div class="menu-image">
+                        <img src="img/baso.jpg" alt="Bakso">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 35.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Bakso</h3>
+                        <p>Meatball soup with noodles and fried wonton</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="noodles">
+                    <div class="menu-image">
+                        <img src="img/mieayam.jpg" alt="Mie Ayam">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 32.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Mie Ayam</h3>
+                        <p>Chicken noodles with mushroom and wonton</p>
+                    </div>
+                </div>
+                
+                <!-- Drinks -->
+                <div class="menu-card" data-category="drinks">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1617704548623-340376564e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Es Teh">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 8.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Es Teh Manis</h3>
+                        <p>Sweetened iced tea with jasmine aroma</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="drinks">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2127&q=80" alt="Es Kelapa">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 15.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Es Kelapa Muda</h3>
+                        <p>Young coconut water with pulp</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="drinks">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1543258103-a62bdc069871?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Jus Alpukat">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 18.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Jus Alpukat</h3>
+                        <p>Creamy avocado juice with chocolate syrup</p>
+                    </div>
+                </div>
+                
+                <!-- Desserts -->
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Pisang Goreng">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 20.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Pisang Goreng</h3>
+                        <p>Fried bananas with chocolate and cheese</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1675843259682-4082b85b96de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Klepon">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 18.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Klepon</h3>
+                        <p>Rice cake balls filled with palm sugar</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1614846091830-23b5d18d8e9d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Bubur Ketan">
+                        <div class="menu-overlay">
+                            <span class="price">Rp 22.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Bubur Ketan Hitam</h3>
+                        <p>Black glutinous rice pudding with coconut milk</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image fade-in">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Warung Nusantara">
+                </div>
+                <div class="about-text fade-in">
+                    <h2>About <span>Warung Nusantara</span></h2>
+                    <p>Warung Nusantara adalah restoran yang menghadirkan cita rasa autentik masakan Indonesia. Berdiri sejak 2010, kami berkomitmen untuk menyajikan hidangan tradisional dari berbagai daerah di Nusantara dengan resep turun-temurun dan bumbu-bumbu pilihan.</p>
+                    <p>Setiap hidangan yang kami sajikan dibuat dengan penuh cinta dan menggunakan bahan-bahan segar berkualitas. Dari rendang yang kaya rempah hingga nasi goreng yang harum, kami ingin membawa pengalaman kuliner Indonesia yang sesungguhnya kepada setiap pelanggan.</p>
+                    <p>Kami percaya bahwa makanan tradisional Indonesia bukan hanya tentang rasa, tetapi juga tentang warisan budaya yang perlu dilestarikan dan dibagikan kepada dunia.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-utensils"></i>
+                            <span>Authentic Recipes</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Fresh Ingredients</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Made with Love</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact <span>Us</span></h2>
+                <p>Get in touch with us for reservations or questions</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Jl. Raya Nusantara No. 123<br>Jakarta Selatan, Indonesia 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+62 21 1234 5678<br>+62 812 3456 7890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@warungnusantara.com<br>reservation@warungnusantara.com</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Google Maps Embed -->
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126930.4016363103!2d106.76231025719266!3d-6.229579349999989!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945f34dbb%3A0x3b9d0f7c0f7c0f7c!2sJakarta%20Selatan%2C%20Kota%20Jakarta%20Selatan%2C%20Daerah%20Khusus%20Ibukota%20Jakarta!5e0!3m2!1sid!2sid!4v1621234567890!5m2!1sid!2sid" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form fade-in">
+                    <h3>Send Us Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Warung <span>Nusantara</span></h3>
+                    <p>Authentic Indonesian Flavors<br>Experience Traditional Taste in Every Bite</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours">
+                        <li><span>Monday - Friday:</span> 10:00 - 22:00</li>
+                        <li><span>Saturday:</span> 09:00 - 23:00</li>
+                        <li><span>Sunday:</span> 09:00 - 22:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Warung Nusantara. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
